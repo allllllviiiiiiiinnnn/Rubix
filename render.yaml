@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: rubix
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: NODE_ENV=production npx tsx server.ts
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: rubix-db
+          property: connectionString
+
+databases:
+  - name: rubix-db
+    plan: free

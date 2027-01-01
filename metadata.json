@@ -1,0 +1,6 @@
+{
+  "name": "Roblox 2016 Baseplate",
+  "description": "A classic 2016 Roblox baseplate remake featuring stud textures, an R6 noob with classic physics, spawn location, void, and player tablist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
